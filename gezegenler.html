@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gezegenler · CubyVerse Wiki</title>
+<meta name="description" content="Gidebileceğin sekiz yer: yakıt bedelleri, tehlikeler, bölgeler ve yer çekimi tek sayfada.">
+<meta name="theme-color" content="#070912">
+<link rel="icon" type="image/png" href="assets/ui/favicon.png">
+<link rel="stylesheet" href="assets/css/wiki.css">
+</head>
+<body class="gz-mars">
+<header class="ust">
+  <button class="menu-dugme" type="button" aria-label="Menüyü aç" aria-expanded="false">☰</button>
+  <a class="logo" href="index.html"><img src="assets/ui/logo.png" alt="CubyVerse"><span>Wiki</span></a>
+  <div class="bosluk"></div>
+  <div class="arama" role="search">
+    <input type="search" placeholder="Wikide ara… (ör. yakıt, ilmenit, Mars)" aria-label="Wikide ara" autocomplete="off">
+    <span class="ipucu-tus"><kbd>/</kbd></span>
+    <div class="arama-sonuc" role="listbox"></div>
+  </div>
+</header>
+<div class="iskelet">
+<nav class="menu" aria-label="Wiki menüsü"><details open><summary><img src="assets/ui/icon_star.png" alt="">Başlangıç</summary><ul><li><a href="ilk-saat.html"><img src="assets/ui/icon_star.png" alt="">İlk saatin</a></li><li><a href="spawn.html"><img src="assets/ui/icon_star.png" alt="">Spawn</a></li><li><a href="ilk-gezegen.html"><img src="assets/gezegen/ay.png" alt="">İlk gezegenin: Ay</a></li><li><a href="ilerleme.html"><img src="assets/ui/icon_flag.png" alt="">Yol haritası</a></li></ul></details><details open><summary><img src="assets/gezegen/dunya.png" alt="">Gezegenler</summary><ul><li><a href="gezegenler.html" class="aktif" aria-current="page"><img src="assets/gezegen/mars.png" alt="">Gezegenler</a></li><li><a href="dunya.html"><img src="assets/gezegen/dunya.png" alt="">Dünya</a></li><li><a href="ay.html"><img src="assets/gezegen/ay.png" alt="">Ay</a></li><li><a href="mars.html"><img src="assets/gezegen/mars.png" alt="">Mars</a></li><li><a href="merkur.html"><img src="assets/gezegen/merkur.png" alt="">Merkür</a></li><li><a href="neptun.html"><img src="assets/gezegen/neptun.png" alt="">Neptün</a></li><li><a href="venus.html"><img src="assets/gezegen/venus.png" alt="">Venüs</a></li><li><a href="yorunge-istasyonu.html"><img src="assets/3d/ist_holo_dunya.png" alt="" class="b3">Yörünge İstasyonu</a></li><li><a href="asteroit-kusagi.html"><img src="assets/3d/ast_kaya.png" alt="" class="b3">Asteroit Kuşağı</a></li><li><a href="yaratiklar.html"><img src="assets/3d/yk_dron_govde.png" alt="" class="b3">Yaratıklar</a></li></ul></details><details><summary><img src="assets/ui/icon_oxygen.png" alt="">Hayatta Kalma</summary><ul><li><a href="tehlikeler.html"><img src="assets/ui/icon_radiation.png" alt="">Tehlikeler ve koruma</a></li><li><a href="oksijen.html"><img src="assets/ui/icon_oxygen.png" alt="">Oksijen</a></li><li><a href="yakit-roket.html"><img src="assets/item/yakit_hucresi.png" alt="">Yakıt ve roket</a></li><li><a href="acil-durum.html"><img src="assets/item/sos_fisegi.png" alt="">Acil durum: /imdat, Acil Kapsül, SOS</a></li><li><a href="us-kiti.html"><img src="assets/item/us_kiti_ay.png" alt="">Üs Kiti</a></li><li><a href="olum.html"><img src="assets/item/kara_kutu.png" alt="">Ölüm ve Kara Kutu</a></li></ul></details><details><summary><img src="assets/item/tezgah_giysi.png" alt="">Donanım ve Üretim</summary><ul><li><a href="uzay-giysisi.html"><img src="assets/item/uzay_giysisi_kask.png" alt="">Uzay Giysisi</a></li><li><a href="moduller.html"><img src="assets/item/modul_jetpack.png" alt="">Modüller</a></li><li><a href="tezgahlar.html"><img src="assets/item/tezgah_hangar.png" alt="">Tezgâhlar</a></li><li><a href="rafineri.html"><img src="assets/item/tezgah_rafineri.png" alt="">Rafineri</a></li><li><a href="laboratuvar.html"><img src="assets/item/tezgah_laboratuvar.png" alt="">Laboratuvar</a></li><li><a href="hangar.html"><img src="assets/item/tezgah_hangar.png" alt="">Hangar</a></li><li><a href="madenler.html"><img src="assets/item/ilmenit.png" alt="">Madenler ve malzemeler</a></li><li><a href="isci-dron.html"><img src="assets/3d/dron_govde.png" alt="" class="b3">İşçi Dron</a></li><li><a href="araclar.html"><img src="assets/3d/rover.png" alt="" class="b3">Araçlar</a></li><li><a href="savas-setleri.html"><img src="assets/item/bosluk_sovalyesi_kask.png" alt="">Savaş Setleri</a></li><li><a href="buyuler.html"><img src="assets/item/buyu_kitabi.png" alt="">Gezegen Büyüleri</a></li></ul></details><details><summary><img src="assets/item/terraform_toprak.png" alt="">Topluluk Projeleri</summary><ul><li><a href="terraform.html"><img src="assets/item/terraform_isi.png" alt="">Mars Terraform</a></li><li><a href="koloniler.html"><img src="assets/ui/icon_people.png" alt="">Koloniler</a></li></ul></details><details><summary><img src="assets/ui/icon_coin.png" alt="">Ekonomi</summary><ul><li><a href="para.html"><img src="assets/ui/icon_coin.png" alt="">Para ve ödüller</a></li><li><a href="pazar.html"><img src="assets/ui/icon_coin.png" alt="">Galaktik Takas Ağı</a></li><li><a href="federasyon.html"><img src="assets/ui/icon_flag.png" alt="">Federasyon Kanalları</a></li><li><a href="piyasa.html"><img src="assets/ui/icon_clock.png" alt="">Haftalık Piyasa</a></li><li><a href="pasaj.html"><img src="assets/ui/pasaj_ikon.png" alt="">Yıldız Çarşısı Pasajı</a></li><li><a href="kurye.html"><img src="assets/ui/kurye_ikon.png" alt="">Kurye İşleri</a></li><li><a href="sirket.html"><img src="assets/ui/sirket_logo_roket.png" alt="">Koloni Şirketleri</a></li><li><a href="usta.html"><img src="assets/ui/usta_ors.png" alt="">Usta İmzası</a></li></ul></details><details><summary><img src="assets/ui/icon_skull.png" alt="">Macera ve Etkinlik</summary><ul><li><a href="bosslar.html"><img src="assets/3d/boss_lav_kafa.png" alt="" class="b3">Bosslar</a></li><li><a href="zindan.html"><img src="assets/ui/icon_sword.png" alt="">Zindanlar</a></li><li><a href="olaylar.html"><img src="assets/ui/icon_clock.png" alt="">Dünya Olayları</a></li><li><a href="etkinlikler.html"><img src="assets/3d/balik_isilti.png" alt="" class="b3">Oyuncu etkinlikleri</a></li><li><a href="gorev-panosu.html"><img src="assets/ui/icon_flag.png" alt="">Görev Panosu</a></li><li><a href="balina.html"><img src="assets/3d/balina_sarki_kristali.png" alt="" class="b3">Uzay Balinaları</a></li><li><a href="muze.html"><img src="assets/ui/icon_star.png" alt="">Müze ve Eserler</a></li><li><a href="hikaye.html"><img src="assets/item/telsiz.png" alt="">Hikâye: Sinyal</a></li></ul></details><details><summary><img src="assets/ui/icon_flag.png" alt="">Yardım</summary><ul><li><a href="kurallar.html"><img src="assets/ui/icon_flag.png" alt="">Kurallar</a></li><li><a href="komutlar.html"><img src="assets/ui/icon_flag.png" alt="">Komutlar</a></li><li><a href="ayarlar.html"><img src="assets/ui/icon_star.png" alt="">Ayarlar</a></li><li><a href="kasalar.html"><img src="assets/item/titanyum.png" alt="">Kasalar</a></li><li><a href="kozmetik.html"><img src="assets/3d/hat_crystal_crown.png" alt="" class="b3">Kozmetik ve Evciller</a></li><li><a href="vip.html"><img src="assets/ui/icon_star.png" alt="">VIP</a></li><li><a href="sss.html"><img src="assets/ui/icon_people.png" alt="">SSS ve sık yapılan hatalar</a></li></ul></details></nav>
+<main id="icerik">
+<nav class="iz" aria-label="Konum"><a href="index.html">Ana sayfa</a><span>›</span><a href="index.html#gezegenler">Gezegenler</a><span>›</span><b>Gezegenler</b></nav><div class="sayfa-baslik"><img src="assets/gezegen/mars.png" alt=""><h1>Gezegenler</h1></div><p class="ozet">Gidebileceğin sekiz yer: yakıt bedelleri, tehlikeler, bölgeler ve yer çekimi tek sayfada.</p><div class="cizgi-tema"></div><details class="icindekiler-mobil"><summary>İçindekiler</summary><ol><li><a href="#harita">Yakıt haritası</a></li><li><a href="#liste">Bütün duraklar</a></li><li><a href="#bolgeler">Bölgeler: Yüzey, Derin, Çekirdek</a></li><li><a href="#yercekimi">Yer çekimi</a></li><li><a href="#inis-pistleri">Rastgele iniş ve geçici pist</a></li><li><a href="#ortak-kurallar">Bütün gezegenlerde geçerli</a></li></ol></details>
+<h2 id="harita">Yakıt haritası<a class="capa" href="#harita" aria-label="Bu bölüme bağlantı">#</a></h2>
+<p>Her halka Dünya'dan kaç <strong>Yakıt Hücresi</strong> tuttuğunu gösterir. Gezegene tıkla, sayfası açılsın.</p>
+<figure class="harita">
+<svg viewBox="0 0 760 420" role="img" aria-label="Dünya'dan gezegenlere yakıt haritası">
+  <defs>
+    <radialGradient id="dunyaIsik"><stop offset="0" stop-color="#4fa8ff" stop-opacity=".45"/><stop offset="1" stop-color="#4fa8ff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g fill="none" stroke-width="1.5">
+    <ellipse cx="90" cy="210" rx="190" ry="150" stroke="#b9c1cf" stroke-opacity=".35" stroke-dasharray="4 6"/>
+    <ellipse cx="90" cy="210" rx="380" ry="175" stroke="#ff9b3d" stroke-opacity=".35" stroke-dasharray="4 6"/>
+    <ellipse cx="90" cy="210" rx="580" ry="190" stroke="#c6d84a" stroke-opacity=".35" stroke-dasharray="4 6"/>
+  </g>
+  <g font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="700">
+    <text x="232" y="74" fill="#b9c1cf">1 hücre</text>
+    <text x="400" y="50" fill="#ff9b3d">2 hücre</text>
+    <text x="600" y="40" fill="#c6d84a">3 hücre</text>
+  </g>
+  <path d="M246 296 Q 330 330 381 322" fill="none" stroke="#7fe6ff" stroke-width="1.5" stroke-dasharray="2 4"/>
+  <text x="290" y="344" fill="#7fe6ff" font-family="Segoe UI, system-ui, sans-serif" font-size="11">mekik: 1 hücre</text>
+  <circle cx="90" cy="210" r="70" fill="url(#dunyaIsik)"/>
+  <a href="dunya.html"><image href="assets/gezegen/dunya.png" x="58" y="178" width="64" height="64" style="image-rendering:pixelated"/>
+    <text x="90" y="262" text-anchor="middle" fill="#e5eaf6" font-family="Segoe UI, system-ui, sans-serif" font-size="14" font-weight="700">Dünya</text></a>
+  <g font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="600" fill="#e5eaf6" text-anchor="middle">
+    <a href="ay.html"><circle class="halo" cx="246" cy="124" r="26" fill="#b9c1cf" opacity=".18"/><image href="assets/gezegen/ay.png" x="228" y="106" width="36" height="36" style="image-rendering:pixelated"/><text x="246" y="162">Ay</text></a>
+    <a href="yorunge-istasyonu.html"><circle class="halo" cx="246" cy="296" r="26" fill="#7fe6ff" opacity=".18"/><image href="assets/3d/ist_holo_dunya.png" x="226" y="276" width="40" height="40"/><text x="246" y="334">İstasyon</text></a>
+    <a href="mars.html"><circle class="halo" cx="381" cy="97" r="26" fill="#ec5b3b" opacity=".2"/><image href="assets/gezegen/mars.png" x="363" y="79" width="36" height="36" style="image-rendering:pixelated"/><text x="381" y="135">Mars</text></a>
+    <a href="merkur.html"><circle class="halo" cx="470" cy="210" r="26" fill="#ff9b3d" opacity=".2"/><image href="assets/gezegen/merkur.png" x="452" y="192" width="36" height="36" style="image-rendering:pixelated"/><text x="470" y="248">Merkür</text></a>
+    <a href="asteroit-kusagi.html"><circle class="halo" cx="381" cy="322" r="26" fill="#b89c80" opacity=".2"/><image href="assets/3d/ast_kaya.png" x="361" y="302" width="40" height="40"/><text x="381" y="360">Asteroit</text></a>
+    <a href="neptun.html"><circle class="halo" cx="628" cy="139" r="26" fill="#4b7dff" opacity=".22"/><image href="assets/gezegen/neptun.png" x="610" y="121" width="36" height="36" style="image-rendering:pixelated"/><text x="628" y="177">Neptün</text></a>
+    <a href="venus.html"><circle class="halo" cx="628" cy="281" r="26" fill="#c6d84a" opacity=".2"/><image href="assets/gezegen/venus.png" x="610" y="263" width="36" height="36" style="image-rendering:pixelated"/><text x="628" y="319">Venüs</text></a>
+  </g>
+</svg>
+<figcaption>İki gezegen arası yolculuk, ikisinden “daha uzak” olanın bedeli kadar tutar (en az 1). Örnek: Ay → Neptün 3 hücre.</figcaption>
+</figure>
+
+<h2 id="liste">Bütün duraklar<a class="capa" href="#liste" aria-label="Bu bölüme bağlantı">#</a></h2>
+<div class="tablo-kap"><table>
+<thead><tr><th>Yer</th><th>Komut</th><th class="sayi">Yakıt</th><th>Hava</th><th>Ana tehlike</th><th>Öne çıkan maden</th></tr></thead>
+<tbody>
+<tr><td><a class="gezegen-cip gz-dunya" href="dunya.html"><img src="assets/gezegen/dunya.png" alt="">Dünya</a></td><td><code>/gezegen dunya</code></td><td class="sayi">0</td><td class="evet">var</td><td>Yok</td><td>Vanilla</td></tr>
+<tr><td><a class="gezegen-cip gz-ay" href="ay.html"><img src="assets/gezegen/ay.png" alt="">Ay</a></td><td><code>/gezegen ay</code></td><td class="sayi">1</td><td class="hayir">yok</td><td>Hava (Çekirdek'te soğuk)</td><td><a class="esya r-uncommon" href="madenler.html#ilmenit"><img src="assets/item/ilmenit.png" alt="">İlmenit</a></td></tr>
+<tr><td><a class="gezegen-cip gz-mars" href="mars.html"><img src="assets/gezegen/mars.png" alt="">Mars</a></td><td><code>/gezegen mars</code></td><td class="sayi">2</td><td class="hayir">yok*</td><td>Gece soğuğu, toz fırtınası</td><td><a class="esya r-uncommon" href="madenler.html#hematit"><img src="assets/item/hematit.png" alt="">Hematit</a></td></tr>
+<tr><td><a class="gezegen-cip gz-merkur" href="merkur.html"><img src="assets/gezegen/merkur.png" alt="">Merkür</a></td><td><code>/gezegen merkur</code></td><td class="sayi">2</td><td class="hayir">yok</td><td>Isı <span class="tk tk-3">3</span></td><td><a class="esya r-uncommon" href="madenler.html#tungsten"><img src="assets/item/tungsten.png" alt="">Tungsten</a></td></tr>
+<tr><td><a class="gezegen-cip gz-neptun" href="neptun.html"><img src="assets/gezegen/neptun.png" alt="">Neptün</a></td><td><code>/gezegen neptun</code></td><td class="sayi">3</td><td class="hayir">yok</td><td>Radyasyon <span class="tk tk-3">3</span>, soğuk <span class="tk tk-2">2</span></td><td><a class="esya r-rare" href="madenler.html#kriyojenik_kristal"><img src="assets/item/kriyojenik_kristal.png" alt="">Kriyojenik Kristal</a></td></tr>
+<tr><td><a class="gezegen-cip gz-venus" href="venus.html"><img src="assets/gezegen/venus.png" alt="">Venüs</a></td><td><code>/gezegen venus</code></td><td class="sayi">3</td><td class="hayir">yok</td><td>Isı <span class="tk tk-3">3</span>, asit</td><td><a class="esya r-uncommon" href="madenler.html#kukurt_kristali"><img src="assets/item/kukurt_kristali.png" alt="">Kükürt Kristali</a></td></tr>
+<tr><td><a class="gezegen-cip gz-istasyon" href="yorunge-istasyonu.html"><img src="assets/3d/ist_holo_dunya.png" alt="">Yörünge İstasyonu</a></td><td><code>/gezegen istasyon</code></td><td class="sayi">1</td><td>içeride var</td><td>Boşluk (dışarısı)</td><td>Maden yok</td></tr>
+<tr><td><a class="gezegen-cip gz-asteroit" href="asteroit-kusagi.html"><img src="assets/3d/ast_kaya.png" alt="">Asteroit Kuşağı</a></td><td><code>/gezegen asteroit</code></td><td class="sayi">2</td><td class="hayir">yok</td><td>Boşluk, mikro meteor</td><td><a class="esya r-rare" href="madenler.html#platin"><img src="assets/item/platin.png" alt="">Platin</a></td></tr>
+</tbody>
+</table></div>
+<p class="soluk kucuk">* Mars'ta terraform %70'i geçince nefes alınır. Bkz. <a href="terraform.html">Mars Terraform</a>.</p>
+<div class="kutu bilgi"><b class="kutu-baslik">Lobi bir gezegen değil</b>Lobi (oyundaki adı “İstasyon”) ve zindanlar gezegen sayılmaz. Lobi ile gidilebilen <strong>Yörünge İstasyonu</strong> farklı yerler.</div>
+
+<h2 id="bolgeler">Bölgeler: Yüzey, Derin, Çekirdek<a class="capa" href="#bolgeler" aria-label="Bu bölüme bağlantı">#</a></h2>
+<p>Ay, Mars, Merkür, Neptün ve Venüs'ün üç bölgesi var. Ne kadar uzağa ve derine gidersen o kadar zor, o kadar değerli.</p>
+<div class="tablo-kap"><table>
+<thead><tr><th>Bölge</th><th>Nerede</th><th>Ne değişir</th></tr></thead>
+<tbody>
+<tr><td><strong>Yüzey</strong></td><td>İniş noktasına yakın, derin sınırının üstü</td><td>Gezegenin bilinen tehlikeleri</td></tr>
+<tr><td><strong>Derin</strong></td><td>İnişin 1000 blok içinde, belli bir yüksekliğin altı</td><td>Madenlerden %30 ihtimalle +1. Düşman yaratıklar 1.5 kat can. Merkür'de gölge ısıdan korumaz.</td></tr>
+<tr><td><strong>Çekirdek</strong></td><td>İniş noktasından 1000 bloktan uzak (her derinlikte)</td><td>Ana tehlike bir kademe artar. Gezegenin en iyi madeni yalnız burada çıkar. Ek maden şansı Derin'den de yüksek. Düşman yaratıklar 2 kat can. Üs kurulamaz.</td></tr>
+</tbody>
+</table></div>
+<p>Can çarpanı yalnız normal yaratıklara uygulanır; bosslar etkilenmez. Çekirdeğe girince ekranda <code>⬢ ÇEKİRDEK · bölge adı</code> yazar.</p>
+<div class="tablo-kap"><table>
+<thead><tr><th>Gezegen</th><th>Yüzey</th><th>Derin</th><th>Çekirdek</th><th>Çekirdekte ek tehlike</th><th>Yalnız Çekirdek'te</th></tr></thead>
+<tbody>
+<tr><td><a class="gezegen-cip gz-ay" href="ay.html"><img src="assets/gezegen/ay.png" alt="">Ay</a></td><td>Huzur Denizi</td><td>Lav Tünelleri (y&lt;35)</td><td>Karanlık Yüz</td><td>Dondurucu soğuk <span class="tk tk-2">2</span></td><td><a class="esya r-epic" href="madenler.html#helyum3"><img src="assets/item/helyum3.png" alt="">Helyum-3</a></td></tr>
+<tr><td><a class="gezegen-cip gz-mars" href="mars.html"><img src="assets/gezegen/mars.png" alt="">Mars</a></td><td>Kızıl Ovalar</td><td>Mars Mağaraları (y&lt;40)</td><td>Kanyon Diyarı</td><td>Soğuk +1</td><td><a class="esya r-epic" href="madenler.html#mars_opali"><img src="assets/item/mars_opali.png" alt="">Mars Opali</a></td></tr>
+<tr><td><a class="gezegen-cip gz-merkur" href="merkur.html"><img src="assets/gezegen/merkur.png" alt="">Merkür</a></td><td>Alacakaranlık Kuşağı</td><td>Lav Havzası (y&lt;22)</td><td>Gündüz Yüzü</td><td>Isı +1</td><td><a class="esya r-rare" href="madenler.html#iridyum"><img src="assets/item/iridyum.png" alt="">İridyum</a></td></tr>
+<tr><td><a class="gezegen-cip gz-neptun" href="neptun.html"><img src="assets/gezegen/neptun.png" alt="">Neptün</a></td><td>Buzullar</td><td>Kristal Vadi (y&lt;40)</td><td>Fırtına Kuşağı</td><td>Radyasyon +1</td><td><a class="esya r-epic" href="madenler.html#neptun_elmas"><img src="assets/item/neptun_elmas.png" alt="">Neptün Elması</a></td></tr>
+<tr><td><a class="gezegen-cip gz-venus" href="venus.html"><img src="assets/gezegen/venus.png" alt="">Venüs</a></td><td>Kükürt Ovaları</td><td>Lav Mağaraları (y&lt;40)</td><td>Volkan Kuşağı</td><td>Asit 1.5 kat</td><td><a class="esya r-epic" href="madenler.html#asit_opali"><img src="assets/item/asit_opali.png" alt="">Asit Opali</a></td></tr>
+</tbody>
+</table></div>
+<div class="kutu ipucu">Çekirdek dışında en iyi madenin cevherini kazarsan oyun sana hatırlatır: “Zayıf damar… yalnız Çekirdek'te çıkar.” Dört Çekirdek madeni, <a class="esya r-epic" href="madenler.html#helyum3"><img src="assets/item/helyum3.png" alt="">Helyum-3</a> <a class="esya r-epic" href="madenler.html#mars_opali"><img src="assets/item/mars_opali.png" alt="">Mars Opali</a> <a class="esya r-rare" href="madenler.html#iridyum"><img src="assets/item/iridyum.png" alt="">İridyum</a> <a class="esya r-epic" href="madenler.html#neptun_elmas"><img src="assets/item/neptun_elmas.png" alt="">Neptün Elması</a>, Rafineri'de birleşince <a class="esya r-epic" href="rafineri.html#kuantum_cekirdek"><img src="assets/item/kuantum_cekirdek.png" alt="">Kuantum Kristali</a> olur.</div>
+
+<h2 id="yercekimi">Yer çekimi<a class="capa" href="#yercekimi" aria-label="Bu bölüme bağlantı">#</a></h2>
+<div class="tablo-kap"><table>
+<thead><tr><th>Yer</th><th>Etki</th></tr></thead>
+<tbody>
+<tr><td><a class="gezegen-cip gz-ay" href="ay.html"><img src="assets/gezegen/ay.png" alt="">Ay</a> <a class="gezegen-cip gz-merkur" href="merkur.html"><img src="assets/gezegen/merkur.png" alt="">Merkür</a></td><td>Hafif: sürekli <strong>Zıplama Gücü II</strong> ve <strong>Yavaş Düşüş</strong></td></tr>
+<tr><td><a class="gezegen-cip gz-neptun" href="neptun.html"><img src="assets/gezegen/neptun.png" alt="">Neptün</a></td><td>Ağır: sürekli <strong>Yavaşlık II</strong></td></tr>
+<tr><td><a class="gezegen-cip gz-dunya" href="dunya.html"><img src="assets/gezegen/dunya.png" alt="">Dünya</a> <a class="gezegen-cip gz-mars" href="mars.html"><img src="assets/gezegen/mars.png" alt="">Mars</a> <a class="gezegen-cip gz-venus" href="venus.html"><img src="assets/gezegen/venus.png" alt="">Venüs</a></td><td>Normal</td></tr>
+<tr><td><a class="gezegen-cip gz-asteroit" href="asteroit-kusagi.html"><img src="assets/3d/ast_kaya.png" alt="">Asteroit Kuşağı</a></td><td>Çok hafif: yaklaşık 3 kat yükseğe zıplarsın, düşüş hasarı azdır</td></tr>
+<tr><td><a class="gezegen-cip gz-istasyon" href="yorunge-istasyonu.html"><img src="assets/3d/ist_holo_dunya.png" alt="">Yörünge İstasyonu</a></td><td>Gözlem küresi, ona çıkan sütun ve istasyon dışı sıfır yer çekimi: zıplamak yukarı, eğilmek aşağı iter</td></tr>
+</tbody>
+</table></div>
+
+<h2 id="inis-pistleri">Rastgele iniş ve geçici pist<a class="capa" href="#inis-pistleri" aria-label="Bu bölüme bağlantı">#</a></h2>
+<p>Roket seni her yolculukta <strong>başka bir yere</strong> indirir: gezegenin doğuş noktasından yaklaşık 250-750 blok uzakta, öteki oyunculardan ayrı, düz ve güvenli bir nokta. Dünya'ya dönüşte de böyledir.</p>
+<p>Sen inmeden oraya ışıklı bir <strong>iniş pisti</strong> kurulur. Yuvarlak pistin ortasında o gezegenin gök bilim simgesi durur; hangi gezegene indiğini simgesinden anlarsın (Ay'da hilal, Neptün'de üç dişli mızrak).</p>
+<div class="tablo-kap"><table>
+<thead><tr><th>Kural</th><th>Değer</th></tr></thead>
+<tbody>
+<tr><td>Pistin ömrü</td><td>Yaklaşık <strong>5 dakika</strong>. Son dakikada uyarılırsın; sonra pist sökülür, arazi eski haline döner.</td></tr>
+<tr><td>Hava</td><td>Pist ayaktayken ortasından <strong>20 blok</strong> çevresinde hava dolar ve gezegenin tehlikeleri işlemez. Pist gidince yalnız tankın kalır.</td></tr>
+<tr><td>Yaratıklar</td><td>Pist ayaktayken <strong>40 blok</strong> çevresinde düşman doğmaz; dışarıdan gelen de pistin koruma alanındaki oyuncuya saldıramaz. Oradan bir yaratığa vurursan bu koruma <strong>20 saniye</strong> kalkar.</td></tr>
+<tr><td>Oyuncu koruması</td><td>İnince <strong>45 saniye</strong> öteki oyunculardan hasar almazsın. Sen saldırırsan koruman kalkar.</td></tr>
+<tr><td>Pusula</td><td><span style="color:#55FFFF">▼</span> geçici pistin, <span style="color:#55FF55">⌂</span> gezegenin iniş kubbesi (doğuş noktası)</td></tr>
+</tbody>
+</table></div>
+<ul>
+  <li>Pistin blokları kırılmaz ve patlamaz; piste blok da konmaz.</li>
+  <li>Rastgele inmediğin iki durum var: gezegenden kolonindeyken ayrılmak ve İniş Bilgisayarı (<a href="hangar.html">Hangar</a>). Bkz. <a href="yakit-roket.html#nereye-inersin">Nereye inersin?</a></li>
+  <li>Dönmek için piste gerek yok: <code>/gezegen dunya</code> bulunduğun yerden çalışır.</li>
+</ul>
+
+<h2 id="ortak-kurallar">Bütün gezegenlerde geçerli<a class="capa" href="#ortak-kurallar" aria-label="Bu bölüme bağlantı">#</a></h2>
+<ul>
+  <li><strong>İniş kubbesi:</strong> her gezegenin doğuş noktası çevresinde 24 blok güvenli alan. Hava dolar, tehlike yok. <a href="gorev-panosu.html">Görev Panosu</a> da oradadır; pusulada <span style="color:#55FF55">⌂</span> ile görünür.</li>
+  <li><strong>Yatak:</strong> Ay, Merkür, Yörünge İstasyonu ve Asteroit Kuşağı'nda yatağa tıklayamazsın (patlar). Gezegende doğma noktası için <a href="us-kiti.html">Üs Kiti</a> kur.</li>
+  <li><strong>Harabeler:</strong> doğuş noktasından uzaklaştıkça karşına uzaylı harabeleri çıkar. Bkz. <a href="muze.html#harabeler">Uzaylı harabeleri</a>.</li>
+  <li><strong>Ölüm:</strong> giysin üstünde kalır, gerisi bir Kara Kutu'ya girer. Bkz. <a href="olum.html">Ölüm ve Kara Kutu</a>.</li>
+  <li><strong>Lobiye kaçmak havayı doldurmaz:</strong> lobi ve spawn tankını ne doldurur ne boşaltır. <code>/spawn geri</code> seni aynı havayla geri bırakır.</li>
+</ul>
+
+<div class="temizle"></div>
+<a class="sonraki gz-dunya" href="dunya.html"><img src="assets/gezegen/dunya.png" alt=""><span><small>Sonraki adım</small><b>Dünya</b></span></a>
+<details class="navbox"><summary><img class="ikon" src="assets/gezegen/dunya.png" alt="">Gezegenler · bütün sayfalar</summary><div class="navbox-satir"><b>Gezegenler</b><div><a href="gezegenler.html" class="aktif">Gezegenler</a><a href="dunya.html">Dünya</a><a href="ay.html">Ay</a><a href="mars.html">Mars</a><a href="merkur.html">Merkür</a><a href="neptun.html">Neptün</a><a href="venus.html">Venüs</a><a href="yorunge-istasyonu.html">Yörünge İstasyonu</a><a href="asteroit-kusagi.html">Asteroit Kuşağı</a><a href="yaratiklar.html">Yaratıklar</a></div></div><div class="navbox-satir"><b>Başlangıç</b><div><a href="ilk-saat.html">İlk saatin</a><a href="spawn.html">Spawn</a><a href="ilk-gezegen.html">İlk gezegenin: Ay</a><a href="ilerleme.html">Yol haritası</a></div></div><div class="navbox-satir"><b>Hayatta Kalma</b><div><a href="tehlikeler.html">Tehlikeler ve koruma</a><a href="oksijen.html">Oksijen</a><a href="yakit-roket.html">Yakıt ve roket</a><a href="acil-durum.html">Acil durum: /imdat, Acil Kapsül, SOS</a><a href="us-kiti.html">Üs Kiti</a><a href="olum.html">Ölüm ve Kara Kutu</a></div></div><div class="navbox-satir"><b>Donanım ve Üretim</b><div><a href="uzay-giysisi.html">Uzay Giysisi</a><a href="moduller.html">Modüller</a><a href="tezgahlar.html">Tezgâhlar</a><a href="rafineri.html">Rafineri</a><a href="laboratuvar.html">Laboratuvar</a><a href="hangar.html">Hangar</a><a href="madenler.html">Madenler ve malzemeler</a><a href="isci-dron.html">İşçi Dron</a><a href="araclar.html">Araçlar</a><a href="savas-setleri.html">Savaş Setleri</a><a href="buyuler.html">Gezegen Büyüleri</a></div></div><div class="navbox-satir"><b>Topluluk Projeleri</b><div><a href="terraform.html">Mars Terraform</a><a href="koloniler.html">Koloniler</a></div></div><div class="navbox-satir"><b>Ekonomi</b><div><a href="para.html">Para ve ödüller</a><a href="pazar.html">Galaktik Takas Ağı</a><a href="federasyon.html">Federasyon Kanalları</a><a href="piyasa.html">Haftalık Piyasa</a><a href="pasaj.html">Yıldız Çarşısı Pasajı</a><a href="kurye.html">Kurye İşleri</a><a href="sirket.html">Koloni Şirketleri</a><a href="usta.html">Usta İmzası</a></div></div><div class="navbox-satir"><b>Macera ve Etkinlik</b><div><a href="bosslar.html">Bosslar</a><a href="zindan.html">Zindanlar</a><a href="olaylar.html">Dünya Olayları</a><a href="etkinlikler.html">Oyuncu etkinlikleri</a><a href="gorev-panosu.html">Görev Panosu</a><a href="balina.html">Uzay Balinaları</a><a href="muze.html">Müze ve Eserler</a><a href="hikaye.html">Hikâye: Sinyal</a></div></div><div class="navbox-satir"><b>Yardım</b><div><a href="kurallar.html">Kurallar</a><a href="komutlar.html">Komutlar</a><a href="ayarlar.html">Ayarlar</a><a href="kasalar.html">Kasalar</a><a href="kozmetik.html">Kozmetik ve Evciller</a><a href="vip.html">VIP</a><a href="sss.html">SSS ve sık yapılan hatalar</a></div></div></details>
+</main>
+<aside class="icindekiler"><b>Bu sayfada</b><ol><li><a href="#harita">Yakıt haritası</a></li><li><a href="#liste">Bütün duraklar</a></li><li><a href="#bolgeler">Bölgeler: Yüzey, Derin, Çekirdek</a></li><li><a href="#yercekimi">Yer çekimi</a></li><li><a href="#inis-pistleri">Rastgele iniş ve geçici pist</a></li><li><a href="#ortak-kurallar">Bütün gezegenlerde geçerli</a></li></ol></aside>
+</div>
+<footer class="alt">
+  CubyVerse Wiki · Sunucu: <b>play.cubyverse.tr</b> · Minecraft 26.3<br>
+  Bilgiler eklentinin kodundan derlendi. Oyunda farklı bir şey görürsen yetkililere haber ver.<br>
+  Resmî bir Minecraft ürünü değildir; Mojang ya da Microsoft ile bağlantısı yoktur. · Güncelleme: 24.12.2026
+</footer>
+<script src="assets/js/wiki.js" data-arama="assets/js/arama-veri.js"></script>
+</body>
+</html>
