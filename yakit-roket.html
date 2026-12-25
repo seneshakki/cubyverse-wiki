@@ -108,7 +108,7 @@
 </tbody>
 </table></div>
 <p>Roket sahnesi varsayılan olarak tam (16 saniye), istersen kısa (2 saniye). Yakıt ikisinde de aynı. Ayarlar: <a href="ayarlar.html">Ayarlar</a>.</p>
-<p>Hangar'daki <strong>İniş Bilgisayarı</strong> geliştirmesiyle roketin, o gezegenden en son kalktığın noktaya iner.</p>
+<p>Hangar'daki <strong>İniş Bilgisayarı</strong> geliştirmesiyle son kaldığın yer yerine kolonine ya da üssüne inmeyi seçebilirsin.</p>
 <div class="vitrin">
   <figure><img src="assets/3d/rocket.png" alt="Roket"><figcaption><b>Roket</b>Kalkış ve iniş sahnesi</figcaption></figure>
   <figure><img src="assets/3d/drop_pod.png" alt="İniş kapsülü"><figcaption><b>İniş kapsülü</b>+1 hücre</figcaption></figure>
@@ -117,9 +117,14 @@
 
 <h2 id="nereye-inersin">Nereye inersin?<a class="capa" href="#nereye-inersin" aria-label="Bu bölüme bağlantı">#</a></h2>
 <ul>
-  <li><strong>Her zaman rastgele:</strong> Roket seni <a href="gezegenler.html#inis-pistleri">rastgele bir noktadaki geçici piste</a> indirir.</li>
-  <li><strong>Kolonin varsa:</strong> O gezegenden en son kendi kolonindeyken ayrıldıysan kolonine inersin. Roketle, <code>/spawn</code> ile ya da oyundan çıkarak ayrılman fark etmez. Ölmek ayrılmak sayılmaz.</li>
-  <li><strong>İniş Bilgisayarı varsa:</strong> <code>/gezegen</code> ile gidince son kalktığın noktaya inersin. Bkz. <a href="hangar.html">Hangar</a>.</li>
+  <li><strong>İlk gidişin:</strong> Roket seni <a href="gezegenler.html#inis-pistleri">rastgele bir noktadaki geçici piste</a> indirir.</li>
+  <li><strong>Sonraki gidişlerin:</strong> O gezegende en son kaldığın yere inersin. Roketle, <code>/spawn</code> ile ya da oyundan çıkarak ayrılman fark etmez.</li>
+  <li><strong>Tehlikeden kaçılmaz:</strong> Mağaradaysan mağaraya, lavın içindeysen lavın içine, düşerken ayrıldıysan havaya, boşluktaysan boşluğa dönersin. İnmeden önce uyarı alırsın.</li>
+  <li><strong>Orada öldüysen:</strong> Öldüğün yerin yakınındaki güvenli bir yere inersin.</li>
+  <li><strong>Kolonin varsa:</strong> O gezegenden en son kendi kolonindeyken ayrıldıysan kolonine inersin.</li>
+  <li><strong>Yer artık yasaksa</strong> (başkasının kolonisi ya da arazisi, Çekirdek, zindan kapısı, canlı bir boss'un yanı): dışındaki en yakın yere inersin. Yakında uygun yer yoksa yeniden rastgele bir noktaya.</li>
+  <li><strong>Giysin eksikse:</strong> Dönme hakkın varsa kolonine ya da üssüne inersin. Bkz. <a href="ilk-gezegen.html">İlk gezegenin: Ay</a>.</li>
+  <li><strong>İniş Bilgisayarı varsa:</strong> gezegen menüsünde sağ tıkla son kaldığın yer yerine kolonini ya da üssünü seçersin. Bkz. <a href="hangar.html">Hangar</a>.</li>
 </ul>
 <p>Kolonide geçici pist kurulmaz, bloklarına dokunulmaz. Kolonide düz ve üstü açık bir yer yoksa hemen dışına inersin; orada da yoksa rastgele bir noktaya.</p>
 
