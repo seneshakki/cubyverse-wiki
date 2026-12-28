@@ -1,0 +1,244 @@
+{
+ "surum": 1,
+ "guncellemeler": [
+  {
+   "kimlik": "g11",
+   "no": 11,
+   "baslik": "Koloni arazisi sınırı, köylüler ve eşya güvenliği",
+   "tarih": null,
+   "canli": false,
+   "maddeler": [
+    {
+     "baslik": "Koloni arazisine üst sınır",
+     "metin": "Bir koloni 64 chunk ve üye başına 16 chunk alabilir, en çok 320. Son 14 gündür girmeyen üye sayılmaz. Alınmış arazi geri alınmaz.",
+     "sayfa": "koloniler.html#arazi"
+    },
+    {
+     "baslik": "Köylüler",
+     "metin": "Özel tezgâhlar köylülere iş vermez. Seninle takas yapmış köylü takaslarını korur, stoğunu yenilemek için sıradan bir iş bloğu ister.",
+     "sayfa": "tezgahlar.html#koylu"
+    },
+    {
+     "baslik": "Özel eşyaların güvende",
+     "metin": "Yeşil tarif kitabı ve tezgâhlar özel eşyalarını sıradan malzeme sanıp harcamaz.",
+     "sayfa": "tezgahlar.html"
+    },
+    {
+     "baslik": "Elindeki eşya kaybolmaz",
+     "metin": "Çantandaki 2x2 üretim karelerinde ya da imlecinde eşya varken oyundan çıkarsan veya sunucu kapanırsa eşya çantana döner."
+    },
+    {
+     "baslik": "Kara Kutu hatırlatması",
+     "metin": "Kara Kutun duruyorsa girişte yeri ve kalan süresi sohbette yazar. Kutunun 1 saati, eskiden olduğu gibi, sen oyunda değilken de işler.",
+     "sayfa": "olum.html#kara-kutu"
+    },
+    {
+     "baslik": "İstila uyarısı",
+     "metin": "Uzaylı İstilası başlayınca oyun, dövüşün ortasında oyundan çıkmaman için seni uyarır.",
+     "sayfa": "olaylar.html#rotasyon"
+    },
+    {
+     "baslik": "Koloni çekirdeği",
+     "metin": "Çekirdeğin tıklama alanı modelin kendisi kadar; çevresinde rahatça blok koyup eşya kullanırsın.",
+     "sayfa": "koloniler.html#cekirdek"
+    }
+   ]
+  },
+  {
+   "kimlik": "g10",
+   "no": 10,
+   "baslik": "Üretilen araçlar, malzeme listesi ve yeni yaratık görünüşleri",
+   "tarih": "2026-12-27",
+   "canli": true,
+   "maddeler": [
+    {
+     "baslik": "Araçlar üretimle açılıyor",
+     "metin": "Gezgin Araba'yı (rover) ve Uçan Motor'u bir kez üretirsin, sonra /arac ile hep ücretsiz çağırırsın.",
+     "sayfa": "araclar.html"
+    },
+    {
+     "baslik": "Malzeme listesi",
+     "metin": "Tezgâhta ya da /atolye tarif kitabında bir eşyanın üstünde Q'ya bas: eksik malzemeleri ekranın solunda durur.",
+     "sayfa": "tezgahlar.html#malzeme-listesi"
+    },
+    {
+     "baslik": "Yaratıklar",
+     "metin": "Merkür ve Neptün'ün canavarları, istiladaki uzaylılar ve Karanlık Gece'nin Gölgeleri kendi görünüşünü aldı.",
+     "sayfa": "yaratiklar.html#merkur-neptun"
+    },
+    {
+     "baslik": "Mars'ta zengin damar",
+     "metin": "Mars'taki ham demir bloğu 9 Hematit verir.",
+     "sayfa": "mars.html"
+    },
+    {
+     "baslik": "Venüs'te zengin damar",
+     "metin": "Venüs'teki ham bakır bloğu 9 Venüs Bakırı verir.",
+     "sayfa": "venus.html"
+    },
+    {
+     "baslik": "Yer altından uçuş yok",
+     "metin": "Başka gezegene gitmeden önce yüzeye çıkman gerekir. Evinin ve koloni binanın içi yer altı sayılmaz.",
+     "sayfa": "yakit-roket.html#kalkis"
+    }
+   ]
+  },
+  {
+   "kimlik": "g9",
+   "no": 9,
+   "baslik": "Chunk chunk koloni arazisi, rastgele uçuş ve silah dengesi",
+   "tarih": "2026-12-27",
+   "canli": true,
+   "maddeler": [
+    {
+     "baslik": "Koloni arazisi",
+     "metin": "Araziyi haritadan chunk chunk seçip büyütürsün. Sınırını direkler ve ışıklı bir çizgi gösterir.",
+     "sayfa": "koloniler.html#arazi"
+    },
+    {
+     "baslik": "Rastgele uçuş",
+     "metin": "/rtp yaz, harcayacağın yakıtı seç: roketin seni bulunduğun gezegende rastgele, güvenli bir yere indirir.",
+     "sayfa": "komutlar.html#rtp"
+    },
+    {
+     "baslik": "Silahlar",
+     "metin": "Plazma Tabancası ve Kriyo Tüfeği 5 atıştan sonra dolum ister. Gezegen silahları eskir, örste tamir edilir.",
+     "sayfa": "hangar.html#silah-omru"
+    },
+    {
+     "baslik": "Boss dövüşü",
+     "metin": "Bossa vurunca vuruşunun işleyip işlemediğini duyar ve görürsün.",
+     "sayfa": "bosslar.html#vurus"
+    },
+    {
+     "baslik": "Zindan",
+     "metin": "Boss arenası genişledi. Zaferden sonra çıkış sayacı ve [Şimdi çık] düğmesi var. Ay Dronu duvardan geçemez.",
+     "sayfa": "zindan.html"
+    },
+    {
+     "baslik": "Karanlık Gece",
+     "metin": "Yalnız Dünya'nın gerçek gecesinde olur, yaratıkları olayla birlikte kaybolur.",
+     "sayfa": "olaylar.html#rotasyon"
+    },
+    {
+     "baslik": "Dönüş havası",
+     "metin": "Bir gezegenden ayrılıp 20 dakika içinde aynı gezegene dönersen tankın yeniden dolmaz, ayrıldığın havayla inersin.",
+     "sayfa": "oksijen.html#donus"
+    },
+    {
+     "baslik": "Kendi auran",
+     "metin": "Kendi auranı ne zaman göreceğini /ayarlar menüsünden seçersin.",
+     "sayfa": "ayarlar.html#kendi-auran"
+    },
+    {
+     "baslik": "Nether'da yatak",
+     "metin": "Nether'da yatağa sağ tıklarsan patlar.",
+     "sayfa": "olum.html#yatak"
+    }
+   ]
+  },
+  {
+   "kimlik": "g8",
+   "no": 8,
+   "baslik": "Ev, tezgâh seviyeleri ve yeni Esc menüsü",
+   "tarih": "2026-12-26",
+   "canli": true,
+   "maddeler": [
+    {
+     "baslik": "Ev",
+     "metin": "Koloninin arazisinde ya da üssünde /sethome ile evini kaydet, aynı gezegendeyken /home ile dön.",
+     "sayfa": "komutlar.html#ev"
+    },
+    {
+     "baslik": "Tezgâh seviyeleri",
+     "metin": "Giysi Tezgâhı, Rafineri ve Laboratuvar 3. seviyeye kadar yükselir.",
+     "sayfa": "tezgahlar.html#seviye"
+    },
+    {
+     "baslik": "Oyuncuya ışınlanma",
+     "metin": "/tpa kabul edilince ışınlanan kişi 5 saniye kıpırdamadan bekler.",
+     "sayfa": "komutlar.html#tpa"
+    },
+    {
+     "baslik": "Alanı göster",
+     "metin": "Koloni çekirdeğinin menüsündeki düğme, koloninin sınırını yerde gösterir.",
+     "sayfa": "koloniler.html#arazi"
+    },
+    {
+     "baslik": "Ölünce uzay giysisi",
+     "metin": "Dünya'da ölünce uzay giysin de Kara Kutu'ya girer. Dünya dışında ölürsen üstünde kalır.",
+     "sayfa": "olum.html#nedir"
+    },
+    {
+     "baslik": "Oksijen tüpü",
+     "metin": "Tüpün kendiliğinden takılmasını /ayarlar menüsünden kapatabilirsin.",
+     "sayfa": "ayarlar.html#oksijen-tupu"
+    },
+    {
+     "baslik": "Komut önerileri",
+     "metin": "Sohbete / yazınca yalnız kullanabildiğin komutlar çıkar.",
+     "sayfa": "komutlar.html"
+    },
+    {
+     "baslik": "Esc menüsü",
+     "metin": "Esc'ye basınca açılan menü bir uzay gemisi konsolu oldu.",
+     "sayfa": "sss.html#gorunum"
+    }
+   ]
+  },
+  {
+   "kimlik": "g7",
+   "no": 7,
+   "baslik": "Ustalık, sunucu marketi ve turuncu tema",
+   "tarih": "2026-12-26",
+   "canli": true,
+   "maddeler": [
+    {
+     "baslik": "Ustalık",
+     "metin": "On dal var: oynadıkça yükselir, sana güç ve sırt süsü kazandırır.",
+     "sayfa": "ustalik.html"
+    },
+    {
+     "baslik": "Sunucu marketi",
+     "metin": "/market ile sabit fiyata taş, cam, kütük, tohum ve yemek al, hasadını sat.",
+     "sayfa": "market.html"
+    },
+    {
+     "baslik": "Pazarda en yüksek fiyat",
+     "metin": "Pazardaki hiçbir ilan ürünün en yüksek fiyatını aşamaz.",
+     "sayfa": "pazar.html#en-yuksek-fiyat"
+    },
+    {
+     "baslik": "Kurallar",
+     "metin": "/kurallar komutu geldi. Küfürlü mesaj gönderilmez.",
+     "sayfa": "kurallar.html#saygi"
+    },
+    {
+     "baslik": "Yeni görünüş",
+     "metin": "Turuncu menüler, gökkuşağı renkli tecrübe çubuğu ve 3B bloklar geldi.",
+     "sayfa": "sss.html#gorunum"
+    },
+    {
+     "baslik": "Başlangıç kiti",
+     "metin": "Başlangıç kitini saatte bir yeniden alırsın: /kit baslangic.",
+     "sayfa": "vip.html#kitler"
+    },
+    {
+     "baslik": "Unvanlar",
+     "metin": "Taktığın unvan sohbette adının önünde görünür.",
+     "sayfa": "kozmetik.html#unvan"
+    },
+    {
+     "baslik": "Evcil dostlar",
+     "metin": "Evcil dostun yalnız spawn'da ve lobide görünür.",
+     "sayfa": "kozmetik.html#gizleme"
+    },
+    {
+     "baslik": "Ölüm yazısı",
+     "metin": "Ölüm yazını sohbette yalnız sen görürsün.",
+     "sayfa": "olum.html#nedir"
+    }
+   ]
+  }
+ ]
+}

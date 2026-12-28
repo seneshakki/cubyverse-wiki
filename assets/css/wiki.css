@@ -495,6 +495,11 @@ a.gezegen-cip:hover { text-decoration: none; background: color-mix(in srgb, var(
 .kutu.uyari::before { content: "!"; }
 .kutu.tehlike { --k: #ef5a5a; }
 .kutu.tehlike::before { content: "✕"; }
+/* henüz oyunda olmayan bilgi: build.py {{yeni:N}}, güncelleme kurulunca kendiliğinden kalkar */
+.siradaki { color: var(--soluk); }
+div.siradaki { border-left: 3px solid var(--altin); padding: 2px 0 2px 12px; margin: 0 0 1rem; }
+.siradaki-etiket { display: inline-block; font-size: .72rem; line-height: 1.5; color: var(--altin); border: 1px solid var(--altin); border-radius: 99px; padding: 0 8px; margin-right: 4px; }
+.guncelleme-gun { margin: -.4rem 0 .4rem; color: var(--sonuk); font-size: .85rem; }
 .ana-madde {
   margin: -.3rem 0 1rem;
   padding: 4px 0 4px 12px;
