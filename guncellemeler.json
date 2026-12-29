@@ -2,6 +2,57 @@
  "surum": 1,
  "guncellemeler": [
   {
+   "kimlik": "g12",
+   "no": 12,
+   "baslik": "Yeni sakin meslekleri ve chunk sınırları",
+   "tarih": "2026-12-29",
+   "canli": true,
+   "maddeler": [
+    {
+     "baslik": "Altı yeni sakin mesleği",
+     "metin": "Koloni sakinleri Oduncu, Çoban, Aşçı, Balıkçı, Hekim ve Telsizci de olabilir.",
+     "sayfa": "koloniler.html#sakinler"
+    },
+    {
+     "baslik": "Oduncu",
+     "metin": "Ahşap Raf'ın başında çalışır (bambu hariç), koloni kasasına rafın ağacından kütük koyar."
+    },
+    {
+     "baslik": "Çoban",
+     "metin": "Dokuma Tezgâhı'nın başında çalışır. Hayvan beslemeden koloni kasasına yün, deri ve yumurta koyar."
+    },
+    {
+     "baslik": "Aşçı",
+     "metin": "Duman Fırını'nın başında çalışır, koloni kasasındaki çiğ et ve balığı pişirir."
+    },
+    {
+     "baslik": "Balıkçı",
+     "metin": "Suyun yanındaki Fıçı'nın başında çalışır, kasaya balık koyar."
+    },
+    {
+     "baslik": "Hekim",
+     "metin": "Kazan'ın başında çalışır, koloni arazisindeki üyeleri dövüşte değilken yavaşça iyileştirir."
+    },
+    {
+     "baslik": "Telsizci",
+     "metin": "Manyetit'in başında çalışır, Uzaylı İstilası'nı çevrimiçi koloni üyelerine 2,5 dakika önceden haber verir."
+    },
+    {
+     "baslik": "Ustalık puan listesi",
+     "metin": "/ustalik menüsünde bir dala sağ tıklayınca o dalda neyin kaç puan verdiği açılır.",
+     "sayfa": "ustalik.html"
+    },
+    {
+     "baslik": "Chunk başına sınır",
+     "metin": "Sunucu kasmasın diye bir chunk'ta (16x16 blok) en çok 25 köylü, 40 hayvan, 16 zırh askısı, 48 eşya çerçevesi ve 64 huni olur. Var olanlar silinmez. Kendiliğinden doğan köylü ve hayvanlar sayılmaz."
+    },
+    {
+     "baslik": "Modellerin altı kapandı",
+     "metin": "Kargo konteyneri, tezgâhlar, üs kitleri ve sera gibi modellerin altındaki blok kırılınca artık içi görünmüyor."
+    }
+   ]
+  },
+  {
    "kimlik": "g11",
    "no": 11,
    "baslik": "Koloni arazisi sınırı, köylüler ve eşya güvenliği",
