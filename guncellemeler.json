@@ -2,6 +2,20 @@
  "surum": 1,
  "guncellemeler": [
   {
+   "kimlik": "g13",
+   "no": 13,
+   "baslik": "Küçük düzeltmeler",
+   "tarih": "2026-12-30",
+   "canli": true,
+   "maddeler": [
+    {
+     "baslik": "Dev ağaç uyarısı",
+     "metin": "Odunculuk 15. seviyede eğilerek dev ladin kesince \"Bu ağaç fazla büyük\" yazısı artık her zaman çıkar. Dev ağaçlar yine tek tek kesilir.",
+     "sayfa": "ustalik.html"
+    }
+   ]
+  },
+  {
    "kimlik": "g12",
    "no": 12,
    "baslik": "Yeni sakin meslekleri ve chunk sınırları",
