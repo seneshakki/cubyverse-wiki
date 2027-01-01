@@ -2,6 +2,25 @@
  "surum": 1,
  "guncellemeler": [
   {
+   "kimlik": "g15",
+   "no": 15,
+   "baslik": "Minimap",
+   "tarih": "2027-01-01",
+   "canli": true,
+   "maddeler": [
+    {
+     "baslik": "Sol üstte harita",
+     "metin": "Çevrendeki 128×128 bloğun yüzeyi ekranın sol üstünde. Mod gerekmez. Kapalı gelir, açmak için /minimap yaz ya da /ayarlar menüsüne bak.",
+     "sayfa": "ayarlar.html#minimap"
+    },
+    {
+     "baslik": "Evin ve kolonin haritada",
+     "metin": "Kendi evin, koloninin çekirdeği ve koloni sınırları haritada görünür. Kendi sınırın camgöbeği düz çizgi, başka kolonilerinki pembe kesik çizgidir.",
+     "sayfa": "ayarlar.html#minimap"
+    }
+   ]
+  },
+  {
    "kimlik": "g13",
    "no": 13,
    "baslik": "Küçük düzeltmeler",
