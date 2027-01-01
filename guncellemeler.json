@@ -2,6 +2,23 @@
  "surum": 1,
  "guncellemeler": [
   {
+   "kimlik": "g16",
+   "no": 16,
+   "baslik": "Sağ tık düzeltmesi ve yeni simgeler",
+   "tarih": "2027-01-01",
+   "canli": true,
+   "maddeler": [
+    {
+     "baslik": "Serum elindeyken sandık açılır",
+     "metin": "Elinde serum, hap ya da başka bir özel eşya varken sandığa, kapıya ya da tezgâha sağ tıklayınca artık eşya harcanmıyor, tıkladığın şey açılıyor."
+    },
+    {
+     "baslik": "Birbirine benzeyen eşyalar ayrıldı",
+     "metin": "Termal Taş, Mars Buzu ve Titanyum Levha yeniden çizildi. Magma Özü, Buz Özü ve Güçlendirilmiş Çelik ile artık karışmıyor."
+    }
+   ]
+  },
+  {
    "kimlik": "g15",
    "no": 15,
    "baslik": "Minimap",
